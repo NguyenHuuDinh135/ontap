@@ -1,0 +1,14 @@
+/home/dinh/Downloads/ontap/ontap/bin/Debug/net10.0/ontap
+/home/dinh/Downloads/ontap/ontap/bin/Debug/net10.0/ontap.deps.json
+/home/dinh/Downloads/ontap/ontap/bin/Debug/net10.0/ontap.runtimeconfig.json
+/home/dinh/Downloads/ontap/ontap/bin/Debug/net10.0/ontap.dll
+/home/dinh/Downloads/ontap/ontap/bin/Debug/net10.0/ontap.pdb
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.GeneratedMSBuildEditorConfig.editorconfig
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.AssemblyInfoInputs.cache
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.AssemblyInfo.cs
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.csproj.CoreCompileInputs.cache
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.dll
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/refint/ontap.dll
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.pdb
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ontap.genruntimeconfig.cache
+/home/dinh/Downloads/ontap/ontap/obj/Debug/net10.0/ref/ontap.dll
